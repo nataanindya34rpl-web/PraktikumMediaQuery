@@ -1,0 +1,28 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+/*Mobile*/
+@media only screen and (min-width:480px ){
+    body{
+        background-color: rgb(149, 255, 111);
+    }
+    h1{
+        font-size: x-small;
+    }
+}
+/*Tablet*/
+@media only screen and (min-width:768px ){
+    body{
+        background-color: rgb(72, 104, 93);
+    }
+}
+/*Laptop/PC*/
+@media only screen and (min-width:1024px ){
+    body{
+        background-color: rgb(255, 186, 97);
+    }
+    h1{
+        font-size: x-large;
+    }
+}
+
